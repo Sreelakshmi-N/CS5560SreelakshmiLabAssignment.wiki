@@ -1,7 +1,11 @@
+# **CS5560 Knowledge Discovery Management**
+## Name: Sreelakshmi Nandanamudi
+## Classid: 17
+
 ## 1. Create a Scala project.
    ### In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.
 
-_Intellij IDEA creates the following SBT-specific directories:_
+**_Intellij IDEA creates the following SBT-specific directories:_**
 
 **target directory** - this directory contains compiler-related information such as generated objects and classes.
 
@@ -13,6 +17,11 @@ IntelliJ IDEA lets you add and refresh dependencies in your SBT project.
 
 To do that, open the build.sbt file and add a dependency. 
 
+### The below screenshots depicts the Scala project creation:
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/Scalaprogram/Documentation/Screenshot%20(285).png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/Scalaprogram/Documentation/Screenshot%20(314).png)
 
 ## 2. Create a Python projectIn PyCharm using Python. 
    Add any library to Python Interpreter and use it in your project
