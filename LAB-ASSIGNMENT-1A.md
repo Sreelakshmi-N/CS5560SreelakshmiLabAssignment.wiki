@@ -4,7 +4,9 @@
 _Intellij IDEA creates the following SBT-specific directories:_
 
 **target directory** - this directory contains compiler-related information such as generated objects and classes.
+
 **build.sbt file** - in this file you can add dependencies, plugins, etc.
+
 **SBT build directory** - this directory contains build-related information such as configuration classes. 
 
 IntelliJ IDEA lets you add and refresh dependencies in your SBT project.
