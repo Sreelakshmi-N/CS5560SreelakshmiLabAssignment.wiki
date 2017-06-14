@@ -51,3 +51,24 @@ c. The brief report on submission using Wiki Page
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(337).png)
 
+## 4. Created a ZenHub Tool Account.
+
+a. Created a board, 3 iterations and 6 tasks and show the analytics graph. 
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(297).png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(298).png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(299).png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(300).png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(301).png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(304).png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(306).png)
+
+b. Add some useful information about your project from analytics graph to Wiki Page.
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(337).png)
