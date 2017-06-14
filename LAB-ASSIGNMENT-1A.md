@@ -2,6 +2,15 @@
 ## Name: Sreelakshmi Nandanamudi
 ## Classid: 17
 
+### Software Used:
+Intelij, Pycharm
+
+**_Intellij_**: IntelliJ IDEA is a Java integrated development environment (IDE) for developing computer software. It is developed by JetBrains and is available as an Apache 2 Licensed community edition,[3] and in a proprietary commercial edition.
+
+**_Pycharm_**: PyCharm is an Integrated Development Environment (IDE) used in computer programming, specifically for the Python language. It is developed by the Czech company JetBrains.[2] It provides code analysis, a graphical debugger, an integrated unit tester, integration with version control systems (VCSes), and supports web development with Django.
+
+PyCharm is cross-platform, with Windows, macOS and Linux versions. The Community Edition is released under the Apache License,[3] and there is also Professional Edition released under a proprietary license - this has extra features.
+
 ## 1. Create a Scala project.
    ### In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.
 
@@ -32,9 +41,11 @@ To configure Python SDK for the current project, follow these steps:
 Open the Settings/Preferences dialog box, and click Project Interpreter page.
 In the Projects pane, choose the desired project.
 
-The below screenshots depicts the Python project creation:
+### The below screenshots depicts the Python project creation:
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(309).png)
+
+### Below screenshot shows the python intepreter in the pycharm environment
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(310).png)
 
