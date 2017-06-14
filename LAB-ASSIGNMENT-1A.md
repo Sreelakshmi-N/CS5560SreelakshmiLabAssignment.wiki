@@ -21,10 +21,11 @@ To do that, open the build.sbt file and add a dependency.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/Scalaprogram/Documentation/Screenshot%20(285).png)
 
+
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/Scalaprogram/Documentation/Screenshot%20(314).png)
 
 ## 2. Create a Python projectIn PyCharm using Python. 
-   Add any library to Python Interpreter and use it in your project
+   ### Add any library to Python Interpreter and use it in your project
 
 To configure Python SDK for the current project, follow these steps:
 
@@ -32,6 +33,7 @@ Open the Settings/Preferences dialog box, and click Project Interpreter page.
 In the Projects pane, choose the desired project.
 
 The below screenshots depicts the Python project creation:
+
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(309).png)
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(310).png)
@@ -47,7 +49,7 @@ b. In the repository pushed the projects (scalaprogram and pythonprogram) into L
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(335).png)
  
-c. The brief report on submission using Wiki Page
+c. The brief report on submission using Wiki Page and the following screenshot shows the home page
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(337).png)
 
