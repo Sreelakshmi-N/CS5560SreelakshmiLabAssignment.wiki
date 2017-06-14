@@ -31,8 +31,23 @@ To configure Python SDK for the current project, follow these steps:
 Open the Settings/Preferences dialog box, and click Project Interpreter page.
 In the Projects pane, choose the desired project.
 
+The below screenshots depicts the Python project creation:
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(309).png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(310).png)
+
 
 ## 3. Create GitHub Account. 
-a. Create CS5560<your name>LabSubmission repository in remote Github. Clone it to local machine. 
-b. In the repository push your projects (scala and python) into Lab Submission1 folder 
-c. Write a brief report on your submission using Wiki Page
+
+a. Created CS5560SreelakshmiLabSubmission repository in remote Github and Cloned it to local machine. 
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(336).png)
+
+b. In the repository pushed the projects (scalaprogram and pythonprogram) into Lab1A folder
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(335).png)
+ 
+c. The brief report on submission using Wiki Page
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(337).png)
+
