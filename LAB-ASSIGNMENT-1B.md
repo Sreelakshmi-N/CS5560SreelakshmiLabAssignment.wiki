@@ -5,9 +5,9 @@
 
 ### 1. Generate the following NLP tasks for the following sentence manually Input:
 
-_a. The dog saw John in the park_
+**_a. The dog saw John in the park_**
 
-### NLP Tasks:
+**NLP Tasks:**
 
 **a. Part-of-speech (POS) tagger**
 
@@ -31,9 +31,9 @@ Result:
 
 saw--park were coreferential entities.
 
-_b. The little bear saw the fine fat trout in the rocky brook._
+**_b. The little bear saw the fine fat trout in the rocky brook._**
 
-### NLP Tasks:
+**NLP Tasks:**
 
 **a. Part-of-speech (POS) tagger**
 
@@ -144,7 +144,7 @@ Each and every sentence is analysed and calculated and the sentiment for every s
 
 ### Create a simple question answering system as an extension of the dataset and tasks done in (2). 
 
-I have created a simple question answering system where I can retrieve the answers based on the questions that were asked. First we need to the perform the NLP operations and have to store it and based on that when the questions such as when,who,what were asked, the corresponding answers were retrieved. 
+****I have created a simple question answering system where I can retrieve the answers based on the questions that were asked. First we need to the perform the NLP operations and have to store it and based on that when the questions such as when,who,what were asked, the corresponding answers were retrieved. 
 
 ### The below screenshot depicts the simple question answering system:
 
@@ -153,3 +153,8 @@ I have created a simple question answering system where I can retrieve the answe
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1B/SentimentAnalysisCoreNLP/documentation/Screenshot%20(340).png)
 
 
+### References:
+
+https://en.wikipedia.org/wiki/Interrogative_word
+
+https://answers.yahoo.com/
