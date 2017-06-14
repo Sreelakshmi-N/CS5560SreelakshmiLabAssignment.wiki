@@ -55,7 +55,7 @@ c. The brief report on submission using Wiki Page and the following screenshot s
 
 ## 4. Created a ZenHub Tool Account.
 
-a. Created a board, 3 iterations and 6 tasks and show the analytics graph. 
+a. Created a board, and the below screenshot shows 3 iterations and 6 tasks and the analytics graph. 
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab1A/pythonprogram/Documentation/Screenshot%20(297).png)
 
