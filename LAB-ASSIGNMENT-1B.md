@@ -39,7 +39,7 @@ saw--park were coreferential entities.
 
 Result:
 
-[(the,DT),(little,ADJ),(bear,NNP),(saw,VBD),(the,DT),(fine,JJ),(fat,JJ),(trout,NNS),(in,IN),(the,DT),(rocky,JJ),(brook,NN)]
+[(the,DT),(little,JJ),(bear,NNP),(saw,VBD),(the,DT),(fine,JJ),(fat,JJ),(trout,NNS),(in,IN),(the,DT),(rocky,JJ),(brook,NN)]
 
 **b. Named entity recognizer (NER)**
 
