@@ -26,6 +26,8 @@ It returns a new RDD by applying a function to all elements of input RDD.
 
 It returns a new RDD by first applying a function to all elements of input RDD, then flattening the results.
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Mapvsflat.jpg)
+
 **b.Map Reduce**
 
 MapReduce is a framework for processing parallelizable problems across large datasets using a large number of computers (nodes), collectively referred to as a cluster. 
@@ -42,10 +44,11 @@ Worker nodes redistribute data based on the output keys (produced by the "map()"
 
 Worker nodes now process each group of output data, per key, in parallel.
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/2.jpg)
+
 **c.Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)**
 
-https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/In%20class.pdf
-
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/3.jpg)
 
 ### 2.In Class Question
 
@@ -53,6 +56,26 @@ https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2
 
 **a.Write a function F in Java using CoreNLP to extract Lemmatized Words**
 
+
+
 **b.Call the function F from a SparkTransformationfunction**
 
+
+
 **c.Use 1 (c) diagram to guide the rest of the task.**
+
+### 3.Take home Question
+
+### Create a simple question answering system as an extension of the dataset and tasks done in (2). 
+Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
+
+Using Spark methods to read the dataset:
+
+Using the spark’s transformation and actions to call the coreNLP function for processing dataset:
+
+### Simple question answering system using at least two Spark Transformations and two Spark Actions:
+
+
+### Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/qa.jpg)
