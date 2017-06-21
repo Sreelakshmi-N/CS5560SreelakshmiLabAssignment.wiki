@@ -5,8 +5,7 @@
 
 ### 1. In Class Question
 
-### Generate the output (changes or transformations in the data) manually when the following Spark tasks are applied on 
-the input text. Show your output in details.
+### Generate the output (changes or transformations in the data) manually when the following Spark tasks are applied on the input text.Show your output in details.
 
 **Input:**
 
@@ -26,7 +25,7 @@ It returns a new RDD by applying a function to all elements of input RDD.
 
 It returns a new RDD by first applying a function to all elements of input RDD, then flattening the results.
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Mapvsflat.jpg)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Mapvsflat.jpg)
 
 **b.Map Reduce**
 
@@ -44,11 +43,11 @@ Worker nodes redistribute data based on the output keys (produced by the "map()"
 
 Worker nodes now process each group of output data, per key, in parallel.
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/2.jpg)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/2.jpg)
 
 **c.Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)**
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/3.jpg)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/3.jpg)
 
 ### 2.In Class Question
 
@@ -56,13 +55,39 @@ Worker nodes now process each group of output data, per key, in parallel.
 
 **a.Write a function F in Java using CoreNLP to extract Lemmatized Words**
 
-
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(344).png)
 
 **b.Call the function F from a SparkTransformationfunction**
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(345).png)
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(346).png)
 
 **c.Use 1 (c) diagram to guide the rest of the task.**
+
+An example of this task is shown below:
+
+Input:
+This is a question answering system. The question is from Quora.
+Output:
+T=> This, The
+
+A => a, answer
+
+I => is
+
+Q => question, Quora
+
+S => system
+
+F => from
+
+Note that the lemmatized word of answering is answer.
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(347).png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(348).png)
+
 
 ### 3.Take home Question
 
@@ -71,11 +96,19 @@ Continuation from Tutorial 1B. Make sure to use at least two Spark Transformatio
 
 Using Spark methods to read the dataset:
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(349).png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(350).png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(351).png)
+
 Using the spark’s transformation and actions to call the coreNLP function for processing dataset:
 
 ### Simple question answering system using at least two Spark Transformations and two Spark Actions:
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(352).png)
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(353).png)
 ### Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/qa.jpg)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2//Documentation/qa.jpg)
