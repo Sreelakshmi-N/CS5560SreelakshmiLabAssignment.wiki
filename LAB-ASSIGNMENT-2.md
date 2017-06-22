@@ -59,8 +59,6 @@ Worker nodes now process each group of output data, per key, in parallel.
 
 **b.Call the function F from a SparkTransformationfunction**
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(345).png)
-
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(346).png)
 
 **c.Use 1 (c) diagram to guide the rest of the task.**
@@ -84,10 +82,10 @@ F => from
 
 Note that the lemmatized word of answering is answer.
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(347).png)
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(348).png)
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(345).png)
 
 ### 3.Take home Question
 
@@ -106,9 +104,14 @@ Using the spark’s transformation and actions to call the coreNLP function for 
 
 ### Simple question answering system using at least two Spark Transformations and two Spark Actions:
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(347).png)
+
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(352).png)
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(355).png)
+
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(353).png)
+
 ### Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2//Documentation/qa.jpg)
