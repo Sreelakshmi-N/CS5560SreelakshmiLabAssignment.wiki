@@ -59,7 +59,7 @@ Worker nodes now process each group of output data, per key, in parallel.
 
 **b.Call the function F from a SparkTransformationfunction**
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(346).png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(356).png)
 
 **c.Use 1 (c) diagram to guide the rest of the task.**
 
@@ -82,6 +82,7 @@ F => from
 
 Note that the lemmatized word of answering is answer.
 
+The below screenshot depicts the usage of the groupby keyword in the spark to group the words based on the starting letter.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(348).png)
 
@@ -89,10 +90,11 @@ Note that the lemmatized word of answering is answer.
 
 ### 3.Take home Question
 
-### Create a simple question answering system as an extension of the dataset and tasks done in (2). 
-Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
+### Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.
 
 Using Spark methods to read the dataset:
+
+I have taken the dataset from the News domain and read the dataset using the spark method as shown below.I have written code in the java and converted the file to RDD and read each line in the RDD. 
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(349).png)
 
@@ -102,7 +104,13 @@ Using Spark methods to read the dataset:
 
 Using the spark’s transformation and actions to call the coreNLP function for processing dataset:
 
+I have used spark transformations Map,flatmap to map the words to their letters and flatmap to map items into a single entity and used spark actions collect count, take to count the number of entities and take particular elements from the processed dataset.
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(358).png)
+
 ### Simple question answering system using at least two Spark Transformations and two Spark Actions:
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(346).png)
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(347).png)
 
@@ -111,6 +119,7 @@ Using the spark’s transformation and actions to call the coreNLP function for 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(355).png)
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab2/Documentation/Screenshot%20(353).png)
+
 
 ### Draw a process diagram for spark methods used (similar to the word count diagram) to guide you through the coding process. Include your diagram in your report.
 
