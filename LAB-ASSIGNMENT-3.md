@@ -59,9 +59,9 @@ Doc#4: The little bear caught a fish in the rocky brook.
 
 ### Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab3/Documentation/img7.jpg)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab3/Documentation/img11.jpg)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab3/Documentation/img9.jpg)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab3/Documentation/img7.jpg)
 
 ### 2.In Class Question
 
