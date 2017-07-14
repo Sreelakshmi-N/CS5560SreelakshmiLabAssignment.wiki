@@ -79,7 +79,7 @@ Given news dataset as the input and after that calculating TFIDF values and next
 
   **_2)Naïve Bayes_**
 
-1)FV1: Data => NLP => TF==> Feature Vector
+**_1)FV1: Data => NLP => TF==> Feature Vector_**
 
 Given news dataset as the input and performed NLP operations on the dataset and after that calculating TF values and next passed it to Random Forest algorithm. 
 
@@ -87,7 +87,7 @@ Given news dataset as the input and performed NLP operations on the dataset and 
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/naiveb22.png)
 
-2)FV2: Data => NLP => TFIDF => Feature Vector 
+**_2)FV2: Data => NLP => TFIDF => Feature Vector_** 
 
 Given news dataset as the input and performed NLP operations on the dataset and after that calculating TFIDF values and next passed it to Random Forest algorithm. 
 
@@ -95,7 +95,7 @@ Given news dataset as the input and performed NLP operations on the dataset and 
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/naiveb12.png)
 
-3)FV3: Data => TFIDF  => Feature Vector  
+**_3)FV3: Data => TFIDF  => Feature Vector_** 
 
 Given news dataset as the input and after that calculating TFIDF values and next passed it to Random Forest algorithm. 
 
@@ -103,7 +103,7 @@ Given news dataset as the input and after that calculating TFIDF values and next
 
   **_3)Decision Tree_**
 
-1)FV1: Data => NLP => TF==> Feature Vector 
+**_1)FV1: Data => NLP => TF==> Feature Vector_**
 
 Given news dataset as the input and performed NLP operations on the dataset and after that calculating TF values and next passed it to Decision Tree algorithm.
 
@@ -111,7 +111,7 @@ Given news dataset as the input and performed NLP operations on the dataset and 
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/decisiont23.png)
 
-2)FV2: Data => NLP => TFIDF => Feature Vector
+**_2)FV2: Data => NLP => TFIDF => Feature Vector_**
 
 Given news dataset as the input and performed NLP operations on the dataset and after that calculating TFIDF values and next passed it to Decision Tree algorithm.
 
@@ -119,7 +119,7 @@ Given news dataset as the input and performed NLP operations on the dataset and 
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/decisiont2.png)
 
-3)FV3: Data => TFIDF  => Feature Vector
+**_3)FV3: Data => TFIDF  => Feature Vector_**
 
 Given news dataset as the input and after that calculating TFIDF values and next passed it to Decision Tree algorithm.
 
@@ -139,27 +139,27 @@ From the above screenshots, we can say that the accuracy is high when we perform
 
 **1)Your own data**
 
-**2)Yahoo! Answer data**(The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled). Questions into one of the following 7 categories:
+**2)Yahoo! Answer data**(The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled). Questions into one of the following 7 categories:**
 
-1)Business&Finance
+**1)Business&Finance**
 
-2)Computers&Internet
+**2)Computers&Internet**
 
-3)Entertainment&Music
+**3)Entertainment&Music**
 
-4)Family&Relationships
+**4)Family&Relationships**
 
-5)Education&Reference
+**5)Education&Reference**
 
-6)Health
+**6)Health**
 
-7)Science&Mathematics
+**7)Science&Mathematics**
 
 I have taken my dataset regarding the science in one folder and the yahoo data set for the science in another folder and performed the clustering and clasification algorithms.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/lda.png)
 
-**b.Report on the results on clustering your questions/answers datasets:  K-Means vs LDA **
+**b.Report on the results on clustering your questions/answers datasets:  K-Means vs LDA**
 
 **KMean output:**
 
@@ -171,15 +171,15 @@ I have taken my dataset regarding the science in one folder and the yahoo data s
 
 **c.Report on the results on the different Feature Vectors used in classification on your questions/answers datasets**
 
-1)FV1: Data => NLP => TF==> Feature Vector 
+**_1)FV1: Data => NLP => TF==> Feature Vector_**
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/nlp123.png)
 
-2)FV2: Data => NLP => TFIDF => Feature Vector 
+**_2)FV2: Data => NLP => TFIDF => Feature Vector_** 
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/tf.png)
 
-3)FV3: Data => TFIDF  => Feature Vector
+**_3)FV3: Data => TFIDF  => Feature Vector_**
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/yahoonnlp.png)
 
@@ -187,61 +187,61 @@ I have taken my dataset regarding the science in one folder and the yahoo data s
 
 ### Using Yahoo dataset
 
-1)Random Forest 
+**1)Random Forest**
 
-1)FV1: Data => NLP => TF==> Feature Vector 
+**_1)FV1: Data => NLP => TF==> Feature Vector_** 
 
 Given news dataset as the input and performed NLP operations on the dataset and after that calculating TF values and next passed it to Random Forest algorithm. 
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/randomtf.png)
 
-2)FV2: Data => NLP => TFIDF => Feature Vector 
+**_2)FV2: Data => NLP => TFIDF => Feature Vector_** 
 
 Given news dataset as the input and performed NLP operations on the dataset and after that calculating TFIDF values and next passed it to Random Forest algorithm.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/randomforest.png)
 
-3)FV3: Data => TFIDF  => Feature Vector
+**_3)FV3: Data => TFIDF  => Feature Vector_**
 
 Given news dataset as the input and after that calculating TFIDF values and next passed it to Random Forest algorithm.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/randomforest.png)
 
-2)Naïve Bayes 
+**2)Naïve Bayes** 
 
-1)FV1: Data => NLP => TF==> Feature Vector 
+**_1)FV1: Data => NLP => TF==> Feature Vector_** 
 
 Given news dataset as the input and performed NLP operations on the dataset and after that calculating TF values and next passed it to Naive bayes algorithm. 
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/yahoonaivetf.png)
 
-2)FV2: Data => NLP => TFIDF => Feature Vector 
+**_2)FV2: Data => NLP => TFIDF => Feature Vector_** 
 
 Given news dataset as the input and performed NLP operations on the dataset and after that calculating TFIDF values and next passed it to Naive bayes algorithm.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/yahoonaive.png)
 
-3)FV3: Data => TFIDF  => Feature Vector
+**_3)FV3: Data => TFIDF  => Feature Vector_**
 
 Given news dataset as the input and after that calculating TFIDF values and next passed it to Naive bayes algorithm.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/yahoonaive.png)
 
-3)Decision Tree
+**3)Decision Tree**
 
-1)FV1: Data => NLP => TF==> Feature Vector 
+**_1)FV1: Data => NLP => TF==> Feature Vector_** 
 
 Given news dataset as the input and performed NLP operations on the dataset and after that calculating TF values and next passed it to Decision Tree algorithm. 
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/decisiontt2.png)
 
-2)FV2: Data => NLP => TFIDF => Feature Vector 
+2)**_FV2: Data => NLP => TFIDF => Feature Vector_** 
 
 Given news dataset as the input and performed NLP operations on the dataset and after that calculating TFIDF values and next passed it to Decision Tree algorithm.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab5/documentation/decisiont3.png)
 
-3)FV3: Data => TFIDF  => Feature Vector
+**_3)FV3: Data => TFIDF  => Feature Vector_**
 
 Given news dataset as the input and after that calculating TFIDF values and next passed it to Decision Tree algorithm.
 
