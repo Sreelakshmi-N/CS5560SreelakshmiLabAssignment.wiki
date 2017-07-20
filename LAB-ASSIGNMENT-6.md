@@ -106,7 +106,7 @@ The below screenshots will depict the results of the queries performed on the fa
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/sql.png)
 
-Visualize ontologies and report them from (i),(ii),(iii)and(iv)questions
+**Visualize ontologies and report them from (i),(ii),(iii)and(iv)questions**
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/2.png)
 
@@ -145,14 +145,14 @@ created the individuals for the related classes and also the data properties,obj
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/191.png)
 
-The below screenshot shows the complete visualization for the given dataset ontology.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/192.png)
 
+The below screenshot shows the complete visualization for the given dataset ontology.
+
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/193.png)
  
-** b.Yahoo! Answer data (The training data contains 2,698 questions, already labeled with one of the following 7 categories. **
-**The test datacontains 1,874 questions that are unlabeled). **
+**b.Yahoo! Answer data (The training data contains 2,698 questions, already labeled with one of the following 7 categories.** **The test datacontains 1,874 questions that are unlabeled).**
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y1.png)
 
@@ -167,7 +167,7 @@ Created the relationhips using the object properties for my dataset and populate
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/s1.png)
 
-**iii.Formulate 5 valid and informative queries and execute them. Report the results **
+**iii.Formulate 5 valid and informative queries and execute them. Report the results**
 
 Created 5 informative queries on my dataset and the below screenshots will display the outputs of the queries executed
 
@@ -186,5 +186,7 @@ Created 5 informative queries on my dataset and the below screenshots will displ
 **Visualize ontologies and report them from (i) and (ii) questions**
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y5.png)
+
+The below screenshot shows the complete visualization for the Yahoo dataset ontology.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y6.png) 
