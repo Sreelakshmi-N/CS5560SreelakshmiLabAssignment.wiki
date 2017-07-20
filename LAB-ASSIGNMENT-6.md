@@ -80,7 +80,6 @@ I have created the 5 subclasses under the class Ethnicity which are African,amer
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/35.png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/36.png)
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/37.png)
 
@@ -93,22 +92,82 @@ I have created the 5 subclasses under the class Ethnicity which are African,amer
 
 I have added 6 individuals to the person class as shown in the below mentioned screenshot.
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/41.png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/42.png)
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/43.png)
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/44.png)
 
-**Perform SPARQL queries based on your new object properties**
+**v.Perform SPARQL queries based on your new object properties**
+
+The below screenshots will depict the results of the queries performed on the family ontology dataset.
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/5.png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/1.png)
+Visualize ontologies and report them from (i),(ii),(iii)and(iv)questions
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/2.png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/3.png)
+The below screenshot shows the complete visualization of the family ontology
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/4.png)
+
+
+
+2.Take home Question
+
+i.Design your own ontology (classes, hierarchy, object and data properties) based one of categories from
+ a.Your own data
+
+I have taken my dataset from domain wiki which contains the detail information about Barak Obama. I have created the knowledge graph using protege for my dataset and created related classes as shown in the screenshot below.
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/12.png)
+
+Created the subclasses for the related classes
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/13.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/14.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/15.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/16.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/17.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/18.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/19.png)
+
+created the individuals for the related classes and also the data properties,object properties and equivalent classes as shown in the below screenshot.
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/191.png)
+
+The below screenshot shows the complete visualization for the given dataset ontology.
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/192.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/193.png)
+ 
+ b.Yahoo! Answer data (The training data contains 2,698 questions, already labeled with one of the following 7 categories. 
+The test datacontains 1,874 questions that are unlabeled). 
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y1.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y2.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y3.png)
+
+ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
+
+
+
+iii.Formulate 5 valid and informative queries and execute them. Report the results 
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y4.png)
+
+Visualize ontologies and report them from (i) and (ii) questions
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y5.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y6.png) 
