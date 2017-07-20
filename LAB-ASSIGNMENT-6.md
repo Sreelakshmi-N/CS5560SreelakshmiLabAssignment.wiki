@@ -4,19 +4,19 @@
 
 ### **Classid: 17**
 
-### **Protégé:**
+### **Protege:**
 
-Protégé is a free, open-source platform to construct domain models and knowledge-based applications with ontologies.
+Protege is a free, open-source platform to construct domain models and knowledge-based applications with ontologies.
 
 ProtegeOWL editor: enables users to build ontology for the Semantic Web, in particular to OWL
 
-◦Classes
+* Classes
 
-◦Properties
+* Properties
 
-◦Instances
+* Instances
 
-◦Reasoning
+* Reasoning
 
 ### **OWL:**
 
@@ -26,11 +26,11 @@ OWL Properties represent relationships between two entities.
 
 There are two main properties:
 
-◦Object properties: to link entity to another entity
+* **Object properties:** to link entity to another entity
 
-◦Datatype properties: to link entity to XML Schema datatype or rdf:literal
+* **Datatype properties:** to link entity to XML Schema datatype or rdf:literal
 
-◦Annotation properties: used to add annotation information to entity (for example label, verisoninformation, comments etc.)
+* **Annotation properties:** used to add annotation information to entity (for example label, verisoninformation, comments etc.)
 
 
 **1.In Class Question**
@@ -114,43 +114,43 @@ The below screenshot shows the complete visualization of the family ontology
 
 
 
-2.Take home Question
+### **2.Take home Question**
 
-i.Design your own ontology (classes, hierarchy, object and data properties) based one of categories from
- a.Your own data
+**i.Design your own ontology (classes, hierarchy, object and data properties) based one of categories from**
+ **a.Your own data**
 
 I have taken my dataset from domain wiki which contains the detail information about Barak Obama. I have created the knowledge graph using protege for my dataset and created related classes as shown in the screenshot below.
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/12.png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/12.png)
 
 Created the subclasses for the related classes
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/13.png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/13.png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/14.png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/14.png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/15.png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/15.png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/16.png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/16.png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/17.png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/17.png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/18.png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/18.png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/19.png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/19.png)
 
 created the individuals for the related classes and also the data properties,object properties and equivalent classes as shown in the below screenshot.
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/191.png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/191.png)
 
 The below screenshot shows the complete visualization for the given dataset ontology.
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/192.png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/192.png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/193.png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/193.png)
  
- b.Yahoo! Answer data (The training data contains 2,698 questions, already labeled with one of the following 7 categories. 
-The test datacontains 1,874 questions that are unlabeled). 
+** b.Yahoo! Answer data (The training data contains 2,698 questions, already labeled with one of the following 7 categories. **
+**The test datacontains 1,874 questions that are unlabeled). **
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y1.png)
 
@@ -158,15 +158,16 @@ The test datacontains 1,874 questions that are unlabeled).
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y3.png)
 
-ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
+
+**ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it**
 
 
 
-iii.Formulate 5 valid and informative queries and execute them. Report the results 
+**iii.Formulate 5 valid and informative queries and execute them. Report the results **
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y4.png)
 
-Visualize ontologies and report them from (i) and (ii) questions
+**Visualize ontologies and report them from (i) and (ii) questions**
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y5.png)
 
