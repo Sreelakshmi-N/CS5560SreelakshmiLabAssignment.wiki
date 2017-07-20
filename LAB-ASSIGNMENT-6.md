@@ -104,6 +104,8 @@ The below screenshots will depict the results of the queries performed on the fa
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/5.png)
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/sql.png)
+
 Visualize ontologies and report them from (i),(ii),(iii)and(iv)questions
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Inclass/2.png)
@@ -161,11 +163,17 @@ The below screenshot shows the complete visualization for the given dataset onto
 
 **ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it**
 
+Created the relationhips using the object properties for my dataset and populated as shown in the below screenshot.
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/s1.png)
 
 **iii.Formulate 5 valid and informative queries and execute them. Report the results **
 
+Created 5 informative queries on my dataset and the below screenshots will display the outputs of the queries executed
+
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y4.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/s2.png)
 
 **Visualize ontologies and report them from (i) and (ii) questions**
 
