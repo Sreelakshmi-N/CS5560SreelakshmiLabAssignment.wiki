@@ -175,6 +175,14 @@ Created 5 informative queries on my dataset and the below screenshots will displ
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/s2.png)
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/s3.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/s4.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/s5.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/s6.png)
+
 **Visualize ontologies and report them from (i) and (ii) questions**
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab6/Documentation/Takehome/y5.png)
