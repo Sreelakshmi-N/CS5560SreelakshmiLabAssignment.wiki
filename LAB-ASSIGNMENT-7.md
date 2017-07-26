@@ -105,13 +105,18 @@ The below screenshots depict the question and answering system that was performe
 
 **a.Your own data**
 
-
+I have taken the dataset from Education domain
 
 **b.Stanford data https://rajpurkar.github.io/SQuAD-explorer/**
 
-**c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. **
 
+**c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. 
+**
 **The test datacontains 1,874 questions that are unlabeled).**
+
+I have taken the dataset from Education domain from both Yahoo Answer data and Stanford data. I have combined both the data into a single data and created ontology. 
+
+
 
 **ii.Automatically create a set of individuals and  triplets from your dataset based on classes and properties in your ontology**
 
