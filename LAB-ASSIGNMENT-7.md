@@ -93,16 +93,19 @@ The below screenshots depict the question and answering system that was performe
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/Screenshot%20(531).png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/Screenshot%20(533).png)
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/Screenshot%20(534).png)
 
  vi.Visualize ontologies and report about your results/observations from the steps 1-5
 
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/Screenshot%20(533).png)
 
 ### 2.Take Home Question
 
 **i.Design your own ontology (classes, hierarchy, object and data properties) based on two datasets from the following datasets**
 
 **a.Your own data**
+
+
 
 **b.Stanford data https://rajpurkar.github.io/SQuAD-explorer/**
 
