@@ -67,7 +67,7 @@ I have created the data properties and object properties by specifying domains a
 
  iii.Prepare a paragraph (in the same domain with your ontology) containing at least 5 sentences (containing at least 10 instances)
 
-
+Super Bowl 50 was an American football game to determine the champion of the National Football League (NFL) for the 2015 season. The American Football Conference (AFC) champion Denver Broncos defeated the National Football Conference (NFC) champion Carolina Panthers 24–10 to earn their third Super Bowl title. The game was played on February 7, 2016, at Levi's Stadium in the San Francisco Bay Area at Santa Clara, California. As this was the 50th Super Bowl, the league emphasized the "golden anniversary" with various gold-themed initiatives, as well as temporarily suspending the tradition of naming each Super Bowl game with Roman numerals under which the game would have been known as Super Bowl so that the logo could prominently feature the Arabic numerals 50.The Panthers finished the regular season with a 15–1 record, and quarterback Cam Newton was named the NFL Most Valuable Player (MVP). They defeated the Arizona Cardinals 49–15 in the NFC Championship Game and advanced to their second Super Bowl appearance since the franchise was founded in 1995. The Broncos finished the regular season with a 12–4 record, and denied the New England Patriots a chance to defend their title from Super Bowl XLIX by defeating them 20–18 in the AFC Championship Game. They joined the Patriots, Dallas Cowboys, and Pittsburgh Steelers as one of four teams that have made eight appearances in the Super Bowl.The Broncos took an early lead in Super Bowl 50 and never trailed. Newton was limited by Denver's defense, which sacked him seven times and forced him into three turnovers, including a fumble which they recovered for a touchdown. Denver linebacker Von Miller was named Super Bowl MVP, recording five solo tackles, 2½ sacks, and two forced fumbles.CBS broadcast Super Bowl 50 in the U.S., and charged an average of $5 million for a 30-second commercial during the game. The Super Bowl 50 halftime show was headlined by the British rock group Coldplay with special guest performers Beyoncé and Bruno Mars, who headlined the Super Bowl XLVII and Super Bowl XLVIII halftime shows, respectively. It was the third-most watched U.S. broadcast ever.
 
  iv.Generate a knowledge graph including new Individuals and new Triplets by the execution of the knowledge graph generation program.
 
@@ -79,11 +79,19 @@ I have visualized my ontology using the VOWL pulgin and the triplets are generat
 
 **Knowledge Graph Generation:**
 
-
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/ontology%20created.png)
 
  v.Design at least 5 questions and  execute the DL queries with your new knowledge graph
 
 The below screenshots depict the question and answering system that was performed on the ontology generated
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/ontology%20created.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/Qa1.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/Qa2.png)
+
+![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/Qa3.png)
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/Screenshot%20(528).png)
 
@@ -106,15 +114,21 @@ The below screenshots depict the question and answering system that was performe
 **a.Your own data**
 
 I have taken the dataset from Education domain
+ 
+Visualization:
+
+
 
 **b.Stanford data https://rajpurkar.github.io/SQuAD-explorer/**
 
+I have taken standford data from University domain.
 
 **c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. 
 **
 **The test datacontains 1,874 questions that are unlabeled).**
 
-I have taken the dataset from Education domain from both Yahoo Answer data and Stanford data. I have combined both the data into a single data and created ontology. 
+I have taken the dataset from University domain from both Yahoo Answer data and Stanford data. I have combined both the data into a single data and created ontology. 
+
 
 
 
