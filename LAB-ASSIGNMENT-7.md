@@ -179,7 +179,6 @@ The following screenshots will depicts the 10 DL queries that were applied to my
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/Screenshot%20(554).png)
 
-![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/Screenshot%20(555).png)
 
 ![](https://github.com/Sreelakshmi-N/CS5560SreelakshmiLabAssignment/blob/master/Lab7/Documentation/Screenshot%20(556).png)
 
